@@ -44,7 +44,7 @@ Regra de escrita: passiva, missões favoritas, frases e reações precisam nasce
 - **Brotim** (Natureza e Movimento): brincalhão, energético e aventureiro. Missões de mover e sair. Passiva Passo Leve. Evoluções: Brisal e Ventania.
 - **Dormim** (Sono e Pausa digital): sereno, dorminhoco e protetor das noites. Missões de pausa digital e de noite. Passiva Noite Serena. Evoluções: Luarina e Noctilua.
 - **Brasim** (Fogo e Conexão): caloroso, animado e companheiro. Missões de conectar e conviver. Passiva Brasa Amiga. Evoluções: Chamim e Solara.
-- **Melim** (Terra e Organização): dedicada, gentil e metódica. Missões de organizar. Passiva Favo em Ordem. Evoluções: Faveira e Colmeia Real.
+- **Melim** (Terra e Organização): dedicada, gentil e metódica. Missões de organizar. Passiva Favo em Ordem. Evoluções: Melissa e Aurimel.
 
 ## Onde mora na interface
 

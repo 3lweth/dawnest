@@ -2,7 +2,7 @@
 
 **Espécie:** Nidin da Terra e da Organização
 **Forma filhote:** abelhinha de corpo dourado e macio, asinhas translúcidas que zumbem baixinho quando ela está concentrada e uma bolsinha de favo onde guarda tudo que encontra
-**Linha evolutiva:** Melim → Faveira (nível 10) → Colmeia Real (nível 25)
+**Linha evolutiva:** Melim → Melissa (nível 10) → Aurimel (nível 25)
 **Passiva:** Favo em Ordem
 
 ## Essência em uma frase
@@ -41,8 +41,8 @@ Celebra as missões de organizar como gestos de cuidado, não de cobrança: arru
 ## Como amadurece nas evoluções
 
 - **Melim (filhote):** abelhinha ansiosa por ajudar e por agradar. Quer arrumar tudo de uma vez, se frustra quando não dá e precisa aprender, com o jogador, que devagar também é método.
-- **Faveira (forma jovem):** vira planejadora serena. Já monta rotinas que se sustentam sozinhas, ensina o jogador a dividir qualquer montanha em favos e sabe abandonar uma lista sem se sentir fracassada.
-- **Colmeia Real (forma guardiã):** a ordem vira legado. Ela não organiza mais coisas, organiza jeitos de viver: a presença dela transforma o cuidado com a casa e com a rotina em algo natural, quase invisível, como uma colmeia que funciona porque cada parte sabe o seu lugar e o seu valor.
+- **Melissa (forma jovem):** vira planejadora serena. Já monta rotinas que se sustentam sozinhas, ensina o jogador a dividir qualquer montanha em favos e sabe abandonar uma lista sem se sentir fracassada.
+- **Aurimel (forma guardiã):** a ordem vira legado. Ela não organiza mais coisas, organiza jeitos de viver: a presença dela transforma o cuidado com a casa e com a rotina em algo natural, quase invisível, como uma colmeia que funciona porque cada parte sabe o seu lugar e o seu valor.
 
 ## O que ela nunca faria
 

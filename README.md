@@ -27,7 +27,7 @@ Você não escolhe o seu ovo: um questionário de afinidade, rápido e sem respo
 | Brotim | Natureza e Movimento | Passo Leve | Brotim, Brisal, Ventania |
 | Dormim | Sono e Pausa digital | Noite Serena | Dormim, Luarina, Noctilua |
 | Brasim | Fogo e Conexão | Brasa Amiga | Brasim, Chamim, Solara |
-| Melim | Terra e Organização | Favo em Ordem | Melim, Faveira, Colmeia Real |
+| Melim | Terra e Organização | Favo em Ordem | Melim, Melissa, Aurimel |
 
 O ovo nasce depois das três primeiras missões. A primeira evolução chega no nível 10 e a forma guardiã, no nível 25. Nenhum Nidin é mais forte que outro: cada um floresce com um tipo de cuidado.
 
