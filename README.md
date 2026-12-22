@@ -35,11 +35,17 @@ O ovo nasce depois das três primeiras missões. A primeira evolução chega no 
 
 O Dawnest tem um glossário que funciona como um caderno de descobertas. Você vê os ovos logo no começo, mas não sabe o que sai de dentro deles. Quando um Nidin é desbloqueado, a entrada dele abre com nome, tipo, personalidade, missões favoritas, passiva e frases típicas. As evoluções ficam em silhueta, com o nome escondido, até a sua criatura evoluir de verdade para aquela forma. Curiosidade boa se alimenta com paciência.
 
+## Personalidade e voz
+
+- Enquanto ainda é um ovo, o Nidin não fala. Quem acompanha você é a narração do jogo, com observações curtas sobre o ovo, e cada espécie tem as suas: um ovo pode parecer bem e quentinho, outro pode brilhar, balançar de leve ou soltar faisquinhas quando uma missão é cumprida.
+- Depois que nasce, cada forma tem as próprias frases. Filhote, forma jovem e forma guardiã falam de jeitos diferentes, porque a voz de cada criatura amadurece junto com ela, sempre a partir da personalidade escrita na ficha de cada Nidin.
+
 ## Estado do projeto
 
-- Etapas 1 a 3 validadas: esqueleto do jogo, regras e banco local, questionário de afinidade e revelação do ovo.
-- Etapa 4 em construção: missões criadas pelo jogador, com categorias, ícones pixelados e recorrência por dia da semana.
-- Próximos passos: ninho com ovo e filhote animados, nascimento, aba de glossário, notificações e o pacote Android de teste.
+- Etapas 1 a 4 validadas: esqueleto do jogo, regras e banco local, questionário de afinidade com revelação do ovo e missões criadas pelo jogador, com categorias, ícones pixelados e recorrência por dia da semana.
+- Etapa 5 construída: ninho vivo com a névoa clareando conforme o progresso, nascimento do Nidin com nome escolhido pelo jogador, evoluções nos níveis 10 e 25 e a aba de Glossário, com as entradas abrindo por desbloqueio.
+- Etapa 6 construída: sons nos eventos do jogo e avisos simulados escritos na voz da criatura, sugerindo missões concretas do seu dia, com ritmo de avisos ajustável e horário de silêncio.
+- Próximos passos: pausa digital, acabamento e o pacote Android de teste.
 - As especificações completas do jogo moram na pasta `docs` deste repositório.
 
 ## Tecnologia
