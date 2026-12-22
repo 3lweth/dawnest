@@ -45,7 +45,9 @@ O Dawnest tem um glossário que funciona como um caderno de descobertas. Você v
 - Etapas 1 a 4 validadas: esqueleto do jogo, regras e banco local, questionário de afinidade com revelação do ovo e missões criadas pelo jogador, com categorias, ícones pixelados e recorrência por dia da semana.
 - Etapa 5 construída: ninho vivo com a névoa clareando conforme o progresso, nascimento do Nidin com nome escolhido pelo jogador, evoluções nos níveis 10 e 25 e a aba de Glossário, com as entradas abrindo por desbloqueio.
 - Etapa 6 construída: sons nos eventos do jogo e avisos simulados escritos na voz da criatura, sugerindo missões concretas do seu dia, com ritmo de avisos ajustável e horário de silêncio.
-- Próximos passos: pausa digital, acabamento e o pacote Android de teste.
+- Etapa 7 construída: a pausa digital chegou à versão web em modo simulado. Você escolhe quais aplicativos quer acompanhar, passa por 3 dias de observação sem julgamento e sem meta, e depois define uma meta gradual de redução, de 10% a 20%. Reduzir rende XP proporcional, e passar da meta não pune nada: sem perda de progresso e sem culpa. A medição real do tempo de uso vem só no Android, com o código nativo em Kotlin.
+- Próximos passos: acabamento e o pacote Android de teste.
+- Teste a versão web atual: [dawnest-4eg.pages.dev](https://dawnest-4eg.pages.dev)
 - As especificações completas do jogo moram na pasta `docs` deste repositório.
 
 ## Tecnologia
